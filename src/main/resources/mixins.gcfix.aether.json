@@ -1,0 +1,11 @@
+{
+  "package": "com.xiaoyu.gcfix.mixin",
+  "required": true,
+  "minVersion": "0.8.5",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "aether"
+  ],
+  "server": [],
+  "client": []
+}
